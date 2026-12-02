@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.exe
+
+# output file created by system("pause>0")
+/0
+
+# empty placeholder files
+Source1.cpp
+Source2.cpp
+
+# local upload helper
+upload_to_github.bat
+push_result.txt
