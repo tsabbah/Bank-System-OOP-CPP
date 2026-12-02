@@ -15,38 +15,11 @@ class clsLoginScreen:protected clsScreen
 
 private:
 
-	/*static void _Login() {
-
-		string UserName = "";
-		string Password = "";
-
-		cout << "Enter UserName : ";
-		UserName = clsInputValidate::ReadString();
-		cout << "Enter Password : ";
-		Password = clsInputValidate::ReadString();
-
-		while (!clsUser::IsUserExist(UserName, Password)) {
-
-			cout << "\nInvlaid Username/Password!\n\n";
-			cout << "Enter UserName : ";
-			UserName = clsInputValidate::ReadString();
-			cout << "Enter Password : ";
-			Password = clsInputValidate::ReadString();
-		}
-
-		clsUser User = clsUser::Find(UserName, Password);
-		if (!User.isEmpty()) {
-			clsMainScreen::ShowMainMenue();
-		}
-
-	}*/
-
-
 
 	static bool _Login() {
-		
+
 		short input = 3;
-		
+
 
 			string UserName = "";
 			string Password = "";
@@ -83,9 +56,6 @@ private:
 
 			return true;
 	}
-
-	
-
 
 
 public:

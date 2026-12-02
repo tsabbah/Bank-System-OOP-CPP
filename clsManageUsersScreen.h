@@ -45,31 +45,31 @@ private:
 
 	static void _ShowListUsersScreen() {
 
-	//	cout << "\nList Users Screen Will be here.\n";
+
 		clsListUsersScreen::ShowListUsers();
 	}
 
 	static void _ShowAddNewUserScreen() {
 
-	//	 cout << "\nAdd New User Screen Will Be Here.\n";
+
 		 clsAddNewUserScreen::ShowAddNewUserScreen();
 	}
 
 	static void _ShowDeleteScreen() {
 
-	//	cout << "\nDelete User Screen Will Be Here.\n";
+
 		clsDeleteUserScreen::ShowDelteUserscreen();
 	}
 
 	static void _ShowUpdateScreen() {
 
-	//	cout << "\nUpdate User Screen Will Be Here.\n";
+
 		clsUpdateUserScreen::ShowUpdateUserScreen();
 	}
 
 	static void _ShowFindScreen() {
 
-	//	cout << "\nFind User Screen Will Be Here.\n";
+
 		clsFindUserScreen::ShowFindUserScreen();
 	}
 
@@ -116,20 +116,16 @@ private:
 
 
 		case enManageUsersMenueOptions::eMainMenue:
-		
+
 			system("cls");
 			MUExit = false;
-		//	_ShowMainMenueScreen();
+
 			return;
-		
 
 
 		}
 
 	}
-
-
-
 
 
 public:
@@ -139,7 +135,7 @@ public:
 		MUExit=true;
 
 		while (MUExit) {
-			
+
 			system("cls");
 			_DrawScreenHeader("\t     Manage users Screen", "");
 
@@ -163,4 +159,3 @@ public:
 
 
 };
-

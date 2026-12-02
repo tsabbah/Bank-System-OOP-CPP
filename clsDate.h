@@ -1,4 +1,3 @@
-
 #pragma once
 #include<iostream>
 #include<string>
@@ -19,7 +18,6 @@ private:
 
 public:
 
-	// ========================= Constructors =========================
 
 	clsDate()
 	{
@@ -56,7 +54,6 @@ public:
 		_Year = Date1.Year;
 	}
 
-	// ========================= Properties =========================
 
 	void SetDay(short Day) { _Day = Day; }
 	short GetDay() { return _Day; }
@@ -72,7 +69,6 @@ public:
 	short GetYear() { return _Year; }
 	__declspec(property(get = GetYear, put = SetYear)) short Year;
 
-	// ========================= Basic Utilities =========================
 
 	static bool isLeapYear(short Year)
 	{
@@ -108,7 +104,6 @@ public:
 		return NumberOfDaysInAYear(_Year);
 	}
 
-	// ========================= Date Validation =========================
 
 	static bool IsValidDate(clsDate Date)
 	{
@@ -131,7 +126,6 @@ public:
 		return IsValidDate(*this);
 	}
 
-	// ========================= Date Conversions =========================
 
 	static string DateToString(clsDate Date)
 	{
@@ -179,7 +173,6 @@ public:
 
 	}
 
-	// ========================= Day Calculations =========================
 
 	static short DaysFromTheBeginingOfTheYear(short Day, short Month, short Year)
 	{
@@ -226,7 +219,6 @@ public:
 		return Date;
 	}
 
-	// ========================= Comparison =========================
 
 	static bool IsDate1BeforeDate2(clsDate Date1, clsDate Date2)
 	{
@@ -243,7 +235,7 @@ public:
 			((Date1.Month == Date2.Month) ?
 				((Date1.Day == Date2.Day) ? true : false)
 				: false)
-			: false; 
+			: false;
 	}
 
 	static bool IsDate1AfterDate2(clsDate Date1, clsDate Date2)
@@ -285,7 +277,6 @@ public:
 		return CompareDates(*this, Date2);
 	}
 
-	// ========================= Add Days =========================
 
 	static bool IsLastDayInMonth(clsDate Date)
 	{
@@ -514,8 +505,6 @@ public:
 	}
 
 
-	// ========================= Decrease =========================
-
 	static clsDate DecreaseDateByOneDay(clsDate Date)
 	{
 		if (Date.Day == 1)
@@ -687,6 +676,4 @@ public:
 	}
 
 
-
 };
-

@@ -30,7 +30,6 @@ private:
     };
 
 
-
     static  void _GoBackToMainMenue()
     {
         cout << setw(37) << left << "" << "\n\tPress any key to go back to Main Menue...\n";
@@ -38,8 +37,6 @@ private:
         system("pause>0");
         ShowMainMenue();
     }
-
-
 
 
     static short _ReadMainMenueOption()
@@ -50,7 +47,6 @@ private:
     }
 
 
-
     static void _ShowAllClientsScreen() {
         if (!CheckAccessRights(clsUser::enPermission::eAll)) {
             return;
@@ -59,7 +55,6 @@ private:
         cout << "\n Clients List Screen Will be here... \n";
         clsClientListScreen::showClientsList();
     }
-
 
 
     static void _ShowAddNewClientsScreen()
@@ -74,7 +69,6 @@ private:
     }
 
 
-
     static void _ShowDeleteClientScreen()
     {
         if (!CheckAccessRights(clsUser::enPermission::pDeleteClient)) {
@@ -84,7 +78,6 @@ private:
         cout << "\nDelete Client Screen Will be here...\n";
         clsDeleteClientScreen::ShowDeleteClientScreen();
     }
-
 
 
     static void _ShowUpdateClientScreen() {
@@ -98,8 +91,6 @@ private:
     }
 
 
-
-
     static void _ShowFindClientScreen() {
         if (!CheckAccessRights(clsUser::enPermission::pFindClient)) {
             return;
@@ -107,7 +98,6 @@ private:
         cout << "\n Find Client screen will be here... \n";
         clsFindclientScreen::ShowFindClientScreen();
     }
-
 
 
     static void _ShowTransactionsMenue(){
@@ -122,7 +112,6 @@ private:
     }
 
 
-
     static void _ShowUsersMenue() {
 
         if (!CheckAccessRights(clsUser::enPermission::pManageUsers)) {
@@ -131,7 +120,6 @@ private:
         cout << "\nUser Menue Will be here...\n";
         clsManageUsersScreen::ShowManageUsersMenue();
     }
-
 
 
     static void _ShowLoginHistory() {
@@ -143,7 +131,7 @@ private:
         cout << "\nLginHistory Will be here...\n";
         clsLoginHistory::ScreenHistoryLogin();
     }
-   
+
 
     static void _ShowCurrentyMenue() {
 
@@ -160,18 +148,8 @@ private:
 
         cout << "\n Click any press to Logout : ";
 
-        //clsLoginScreen::ShowLoginScreen();
-       // CurrentUser = clsUser::Find("","");
 
     }
-
-
-
-
-
-
-
-
 
 
     static void _PerFromMainMenueOption(enMainMenueOption MainMenueOption) {
@@ -280,4 +258,3 @@ public:
     }
 
 };
-

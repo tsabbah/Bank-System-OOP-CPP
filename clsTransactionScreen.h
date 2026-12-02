@@ -61,10 +61,8 @@ private:
 	}
 
 	static void  _ShowMainMenueScreen() {
-		//clsMainScreen::ShowMainMenue();
+
 	}
-
-
 
 
 	static void _GoBackToTransactionsMenue()
@@ -112,20 +110,11 @@ private:
 
 		case enTransactionMenueOption::eShowMainMenue:
 			TExit = false;
-			//_ShowMainMenueScreen();
+
 			return;
 
 		}
 	}
-
-
-
-
-	
-
-
-
-
 
 
 public:
@@ -157,7 +146,6 @@ public:
 
 		}
 	}
-	
+
 
 };
-
